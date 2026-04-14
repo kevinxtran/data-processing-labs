@@ -1,0 +1,16 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Build and IDE output from standalone project kept for later
+Project 2/
+
+# Course-level material
+CSE-511-Summer-2023-MCS-Syllabus.pdf
+
+# Large local dataset kept outside the published repo
+Assignment 3/ml-10M100K/
+
+# OS files
+.DS_Store
+Thumbs.db
